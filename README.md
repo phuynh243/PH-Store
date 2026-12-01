@@ -11,62 +11,122 @@
 
 ## 2. Tên đề tài
 
-Xây dựng và triển khai website bán điện thoại iPhone
-tích hợp quản trị và bảo mật mạng.
+Xây dựng website kinh doanh điện thoại iPhone PH Store.
 
 ## 3. Giới thiệu đề tài
 
-PH Store là hệ thống website hỗ trợ kinh doanh điện
-thoại iPhone trực tuyến, giúp khách hàng dễ dàng tìm
-kiếm, xem thông tin, đánh giá và lựa chọn sản phẩm.
+PH Store là website hỗ trợ kinh doanh điện thoại
+iPhone trực tuyến, giúp khách hàng dễ dàng tìm kiếm,
+xem thông tin, đánh giá và lựa chọn sản phẩm.
 
-Hệ thống cung cấp trang quản trị riêng để người quản
-trị quản lý sản phẩm, khách hàng và hoạt động kinh doanh.
+Website tập trung vào giao diện hiện đại, trải nghiệm
+người dùng (UI/UX) và khả năng ứng dụng thực tế.
+
+Hệ thống cung cấp trang quản trị riêng để chủ cửa hàng
+có thể quản lý và cập nhật sản phẩm một cách thuận tiện.
 
 ## 4. Mục tiêu đề tài
 
-- Xây dựng website bán điện thoại hoàn chỉnh.
-- Hỗ trợ đăng ký, đăng nhập và phân quyền.
-- Quản lý sản phẩm, giỏ hàng và đánh giá.
-- Hỗ trợ mua hàng qua điện thoại, SMS, Zalo, Facebook.
-- Xây dựng trang quản trị Admin riêng.
-- Đảm bảo an toàn và bảo mật hệ thống.
-- Triển khai website phục vụ kinh doanh thực tế.
+- Xây dựng website có giao diện đẹp, hiện đại.
+- Tối ưu trải nghiệm người dùng.
+- Hiển thị thông tin sản phẩm đầy đủ và rõ ràng.
+- Hỗ trợ tìm kiếm và lựa chọn sản phẩm.
+- Hỗ trợ khách hàng liên hệ mua hàng thuận tiện.
+- Xây dựng trang quản trị sản phẩm.
+- Đảm bảo bảo mật cơ bản cho hệ thống.
+- Có khả năng ứng dụng vào kinh doanh thực tế.
 
-## 5. Công nghệ dự kiến
+## 5. Chức năng chính
 
-| Thành phần | Công nghệ |
+### 5.1. Khách hàng
+
+- Xem trang chủ và danh sách sản phẩm.
+- Tìm kiếm và lọc sản phẩm.
+- Xem hình ảnh và thông tin chi tiết sản phẩm.
+- Đăng ký, đăng nhập và đăng xuất.
+- Bình luận và đánh giá sản phẩm.
+- Thêm, cập nhật và xóa sản phẩm trong giỏ hàng.
+- Liên hệ mua hàng qua điện thoại, SMS, Zalo và Facebook.
+
+### 5.2. Quản trị viên
+
+- Đăng nhập trang quản trị.
+- Thêm, sửa, xóa và ẩn sản phẩm.
+- Quản lý danh mục sản phẩm.
+- Quản lý hình ảnh, giá bán và tình trạng hàng.
+- Quản lý tài khoản khách hàng.
+- Quản lý bình luận và đánh giá.
+
+## 6. Công nghệ sử dụng
+
+| Công nghệ | Mục đích |
 |---|---|
-| Frontend | ReactJS, Tailwind CSS |
-| Backend | Python, Django REST Framework |
-| Database | PostgreSQL |
-| Server | Ubuntu Server |
-| Web Server | Nginx |
-| Deployment | Docker |
-| Version Control | Git, GitHub |
+| Python | Ngôn ngữ lập trình |
+| Django | Xây dựng hệ thống website |
+| Django Admin | Quản trị hệ thống |
+| HTML | Xây dựng cấu trúc giao diện |
+| CSS | Thiết kế giao diện |
+| JavaScript | Xử lý tương tác người dùng |
+| Bootstrap | Hỗ trợ thiết kế Responsive |
+| PostgreSQL | Lưu trữ dữ liệu |
+| GitHub | Quản lý mã nguồn và tiến độ |
 
-## 6. Kế hoạch thực hiện
+## 7. Định hướng UI/UX
+
+- Giao diện hiện đại, đơn giản và dễ sử dụng.
+- Hình ảnh sản phẩm rõ nét.
+- Thông tin giá bán dễ quan sát.
+- Bố cục thống nhất giữa các trang.
+- Điều hướng thuận tiện.
+- Tối ưu thao tác tìm kiếm và mua hàng.
+- Tương thích máy tính, máy tính bảng và điện thoại.
+- Hiển thị thông báo rõ ràng khi người dùng thao tác.
+
+## 8. Phạm vi đồ án
+
+Đồ án tập trung vào việc giới thiệu sản phẩm,
+tương tác khách hàng và quản trị sản phẩm.
+
+Không tích hợp thanh toán trực tuyến, trí tuệ nhân tạo
+và các nghiệp vụ quản lý kinh doanh phức tạp.
+
+Giao dịch mua bán được xác nhận trực tiếp giữa
+khách hàng và cửa hàng.
+
+## 9. Kế hoạch thực hiện
 
 | Tuần | Nội dung |
 |---|---|
 | 1 | Khảo sát và phân tích nghiệp vụ |
-| 2 | Thiết kế hệ thống và cơ sở dữ liệu |
-| 3 | Xây dựng Backend và API |
-| 4 | Xây dựng trang quản trị Admin |
-| 5 | Xây dựng giao diện khách hàng |
-| 6 | Bảo mật, tính năng nâng cao và triển khai |
-| 7 | Kiểm thử và hoàn thiện đồ án |
+| 2 | Thiết kế UI/UX và cơ sở dữ liệu |
+| 3 | Xây dựng Django và trang quản trị |
+| 4 | Xây dựng giao diện và hiển thị sản phẩm |
+| 5 | Xây dựng các chức năng tương tác |
+| 6 | Hoàn thiện UI/UX và kiểm thử |
+| 7 | Triển khai và hoàn thiện báo cáo |
 
-## 7. Tài liệu đồ án
+## 10. Tài liệu đồ án
 
 - [Phân tích nghiệp vụ](docs/business-analysis.md)
 - [Yêu cầu hệ thống](docs/requirements.md)
 - [Tìm hiểu Markdown](docs/markdown-notes.md)
 
-## 8. Báo cáo tiến độ hằng ngày
+## 11. Báo cáo tiến độ
 
 - [Ngày 01 - 27/11/2026](daily-reports/day-01.md)
 
-## 9. Trạng thái dự án
+## 12. Lịch sử điều chỉnh
 
-Đang thực hiện giai đoạn khảo sát và phân tích nghiệp vụ.
+### Ngày 01/12/2026
+
+Điều chỉnh phạm vi đồ án theo góp ý của giảng viên:
+
+- Đơn giản hóa công nghệ sử dụng.
+- Loại bỏ các nghiệp vụ phức tạp.
+- Tập trung vào chức năng tương tác với người dùng.
+- Ưu tiên chất lượng giao diện và trải nghiệm UI/UX.
+
+## 13. Trạng thái dự án
+
+Đang trong giai đoạn phân tích và điều chỉnh
+phạm vi hệ thống.
