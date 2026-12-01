@@ -11,51 +11,65 @@
 
 ## 2. Tên đề tài
 
-Xây dựng website kinh doanh điện thoại iPhone PH Store.
+Xây dựng website kinh doanh điện thoại iPhone PH Store
+hướng đến tối ưu trải nghiệm người dùng.
 
 ## 3. Giới thiệu đề tài
 
-PH Store là website hỗ trợ kinh doanh điện thoại
-iPhone trực tuyến, giúp khách hàng dễ dàng tìm kiếm,
-xem thông tin, đánh giá và lựa chọn sản phẩm.
+PH Store là website giới thiệu và hỗ trợ kinh doanh
+điện thoại iPhone trực tuyến.
 
-Website tập trung vào giao diện hiện đại, trải nghiệm
-người dùng (UI/UX) và khả năng ứng dụng thực tế.
+Website giúp khách hàng dễ dàng tìm kiếm, xem thông tin,
+lưu sản phẩm yêu thích, sử dụng giỏ hàng và liên hệ
+trực tiếp với cửa hàng để mua sản phẩm.
 
-Hệ thống cung cấp trang quản trị riêng để chủ cửa hàng
-có thể quản lý và cập nhật sản phẩm một cách thuận tiện.
+Hệ thống tập trung vào giao diện hiện đại, trải nghiệm
+người dùng và khả năng ứng dụng trong thực tế.
 
 ## 4. Mục tiêu đề tài
 
-- Xây dựng website có giao diện đẹp, hiện đại.
-- Tối ưu trải nghiệm người dùng.
-- Hiển thị thông tin sản phẩm đầy đủ và rõ ràng.
+- Xây dựng website có giao diện hiện đại.
+- Tối ưu trải nghiệm người dùng (UI/UX).
+- Hiển thị thông tin sản phẩm rõ ràng.
 - Hỗ trợ tìm kiếm và lựa chọn sản phẩm.
-- Hỗ trợ khách hàng liên hệ mua hàng thuận tiện.
-- Xây dựng trang quản trị sản phẩm.
-- Đảm bảo bảo mật cơ bản cho hệ thống.
-- Có khả năng ứng dụng vào kinh doanh thực tế.
+- Hỗ trợ lưu sản phẩm yêu thích và giỏ hàng.
+- Đơn giản hóa quá trình liên hệ mua hàng.
+- Hỗ trợ quản trị sản phẩm thuận tiện.
+- Đảm bảo bảo mật cơ bản.
 
 ## 5. Chức năng chính
 
-### 5.1. Khách hàng
+### 5.1. Khách vãng lai
 
-- Xem trang chủ và danh sách sản phẩm.
+- Xem trang chủ.
+- Xem danh sách sản phẩm.
+- Xem chi tiết sản phẩm.
 - Tìm kiếm và lọc sản phẩm.
-- Xem hình ảnh và thông tin chi tiết sản phẩm.
-- Đăng ký, đăng nhập và đăng xuất.
-- Bình luận và đánh giá sản phẩm.
-- Thêm, cập nhật và xóa sản phẩm trong giỏ hàng.
-- Liên hệ mua hàng qua điện thoại, SMS, Zalo và Facebook.
+- Đăng ký tài khoản.
+- Đăng nhập tài khoản.
+- Liên hệ mua hàng.
 
-### 5.2. Quản trị viên
+### 5.2. Khách hàng
+
+- Sử dụng các chức năng của khách vãng lai.
+- Đăng xuất tài khoản.
+- Thêm và xóa sản phẩm yêu thích.
+- Thêm sản phẩm vào giỏ hàng.
+- Cập nhật số lượng sản phẩm trong giỏ hàng.
+- Xóa sản phẩm khỏi giỏ hàng.
+- Xem tổng giá trị giỏ hàng.
+- Liên hệ mua hàng qua điện thoại, SMS,
+  Zalo hoặc Facebook.
+
+### 5.3. Quản trị viên
 
 - Đăng nhập trang quản trị.
 - Thêm, sửa, xóa và ẩn sản phẩm.
 - Quản lý danh mục sản phẩm.
-- Quản lý hình ảnh, giá bán và tình trạng hàng.
+- Quản lý hình ảnh sản phẩm.
+- Cập nhật giá bán.
+- Cập nhật tình trạng còn hàng.
 - Quản lý tài khoản khách hàng.
-- Quản lý bình luận và đánh giá.
 
 ## 6. Công nghệ sử dụng
 
@@ -66,31 +80,48 @@ có thể quản lý và cập nhật sản phẩm một cách thuận tiện.
 | Django Admin | Quản trị hệ thống |
 | HTML | Xây dựng cấu trúc giao diện |
 | CSS | Thiết kế giao diện |
-| JavaScript | Xử lý tương tác người dùng |
+| JavaScript | Xử lý tương tác giao diện |
 | Bootstrap | Hỗ trợ thiết kế Responsive |
 | PostgreSQL | Lưu trữ dữ liệu |
 | GitHub | Quản lý mã nguồn và tiến độ |
 
 ## 7. Định hướng UI/UX
 
-- Giao diện hiện đại, đơn giản và dễ sử dụng.
+- Thiết kế hiện đại và tối giản.
 - Hình ảnh sản phẩm rõ nét.
-- Thông tin giá bán dễ quan sát.
-- Bố cục thống nhất giữa các trang.
-- Điều hướng thuận tiện.
-- Tối ưu thao tác tìm kiếm và mua hàng.
-- Tương thích máy tính, máy tính bảng và điện thoại.
-- Hiển thị thông báo rõ ràng khi người dùng thao tác.
+- Màu sắc và bố cục thống nhất.
+- Thông tin sản phẩm dễ đọc.
+- Điều hướng đơn giản và thuận tiện.
+- Tối ưu số lượng thao tác của khách hàng.
+- Tương thích với máy tính và điện thoại.
+- Tối ưu tốc độ tải trang.
+- Hiển thị phản hồi khi người dùng thao tác.
 
 ## 8. Phạm vi đồ án
 
-Đồ án tập trung vào việc giới thiệu sản phẩm,
-tương tác khách hàng và quản trị sản phẩm.
+### Trong phạm vi
 
-Không tích hợp thanh toán trực tuyến, trí tuệ nhân tạo
-và các nghiệp vụ quản lý kinh doanh phức tạp.
+- Website giới thiệu sản phẩm.
+- Tìm kiếm và lọc sản phẩm.
+- Quản lý tài khoản.
+- Danh sách sản phẩm yêu thích.
+- Giỏ hàng.
+- Liên hệ mua hàng.
+- Quản trị sản phẩm.
+- Bảo mật cơ bản.
 
-Giao dịch mua bán được xác nhận trực tiếp giữa
+### Ngoài phạm vi
+
+- Bình luận và đánh giá sản phẩm.
+- Thanh toán trực tuyến.
+- Quản lý đơn hàng.
+- Quản lý vận chuyển.
+- Thống kê doanh thu.
+- Tính toán trả góp.
+- Trí tuệ nhân tạo.
+- Các nghiệp vụ quản lý kinh doanh phức tạp.
+
+Giao dịch mua bán được thực hiện trực tiếp giữa
 khách hàng và cửa hàng.
 
 ## 9. Kế hoạch thực hiện
@@ -100,9 +131,9 @@ khách hàng và cửa hàng.
 | 1 | Khảo sát và phân tích nghiệp vụ |
 | 2 | Thiết kế UI/UX và cơ sở dữ liệu |
 | 3 | Xây dựng Django và trang quản trị |
-| 4 | Xây dựng giao diện và hiển thị sản phẩm |
-| 5 | Xây dựng các chức năng tương tác |
-| 6 | Hoàn thiện UI/UX và kiểm thử |
+| 4 | Xây dựng giao diện hiển thị sản phẩm |
+| 5 | Xây dựng tài khoản, yêu thích và giỏ hàng |
+| 6 | Tối ưu UI/UX, bảo mật và kiểm thử |
 | 7 | Triển khai và hoàn thiện báo cáo |
 
 ## 10. Tài liệu đồ án
@@ -122,11 +153,12 @@ khách hàng và cửa hàng.
 Điều chỉnh phạm vi đồ án theo góp ý của giảng viên:
 
 - Đơn giản hóa công nghệ sử dụng.
-- Loại bỏ các nghiệp vụ phức tạp.
-- Tập trung vào chức năng tương tác với người dùng.
-- Ưu tiên chất lượng giao diện và trải nghiệm UI/UX.
+- Thu gọn các nghiệp vụ không cần thiết.
+- Loại bỏ chức năng bình luận và đánh giá.
+- Bổ sung danh sách sản phẩm yêu thích.
+- Tập trung vào giao diện và trải nghiệm người dùng.
+- Ưu tiên khả năng ứng dụng thực tế.
 
 ## 13. Trạng thái dự án
 
-Đang trong giai đoạn phân tích và điều chỉnh
-phạm vi hệ thống.
+Đang trong giai đoạn phân tích và thiết kế hệ thống.
