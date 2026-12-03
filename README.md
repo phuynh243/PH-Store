@@ -125,7 +125,7 @@ Giao dịch mua bán được thực hiện trực tiếp giữa
 khách hàng và cửa hàng.
 
 ## 9. Kế hoạch thực hiện
-@@ -100,9 +131,9 @@ khách hàng và cửa hàng.
+
 | 1 | Khảo sát và phân tích nghiệp vụ |
 | 2 | Thiết kế UI/UX và cơ sở dữ liệu |
 | 3 | Xây dựng Django và trang quản trị |
