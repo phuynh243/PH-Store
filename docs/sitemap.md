@@ -185,12 +185,60 @@ khi cấu hình Django Admin.
 - Tách biệt giao diện khách hàng và quản trị viên.
 - Tối ưu trải nghiệm trên thiết bị di động.
 
-## 9. Kết luận
+## 9. Thiết kế giao diện đa thiết bị (Responsive Web Design)
 
-Sitemap xác định cấu trúc tổng thể của PH Store,
-bao gồm 8 trang chức năng phía khách hàng và
-4 nhóm chức năng phía quản trị.
+Website PH Store được thiết kế theo hướng Responsive,
+đảm bảo khả năng hiển thị và sử dụng trên nhiều thiết bị.
 
-Cấu trúc được thiết kế theo hướng đơn giản,
-tập trung vào hiển thị sản phẩm và trải nghiệm
-người dùng, phù hợp với phạm vi đồ án.
+### 9.1. Thiết bị hỗ trợ
+
+- Máy tính để bàn (Desktop/PC).
+- Máy tính xách tay (Laptop).
+- Máy tính bảng (Tablet).
+- Điện thoại thông minh (Mobile).
+
+### 9.2. Yêu cầu giao diện
+
+- Tự động điều chỉnh theo kích thước màn hình.
+- Hình ảnh sản phẩm tự động co giãn.
+- Thanh điều hướng phù hợp với từng thiết bị.
+- Không bị tràn nội dung theo chiều ngang.
+- Văn bản rõ ràng, dễ đọc.
+- Nút chức năng dễ thao tác bằng chuột và cảm ứng.
+- Đảm bảo đầy đủ chức năng trên các thiết bị.
+- Hỗ trợ chế độ màn hình ngang và dọc.
+
+### 9.3. Bố cục hiển thị dự kiến
+
+| Thiết bị | Chiều rộng viewport | Số cột sản phẩm |
+|---|---|---|
+| Mobile nhỏ | Dưới 576px | 1-2 cột |
+| Mobile lớn | 576-767px | 2 cột |
+| Tablet | 768-991px | 2-3 cột |
+| PC và Laptop | Từ 992px | 4 cột |
+
+### 9.4. Công nghệ hỗ trợ
+
+- Bootstrap Responsive Grid System.
+- CSS Media Queries.
+- CSS Flexbox và Grid.
+- Responsive Images.
+
+### 9.5. Kiểm thử giao diện
+
+- Kiểm thử trên nhiều kích thước màn hình.
+- Kiểm thử trên Chrome, Edge, Safari và Firefox.
+- Kiểm thử thao tác tìm kiếm sản phẩm.
+- Kiểm thử đăng nhập, yêu thích và giỏ hàng.
+- Kiểm thử các phương thức liên hệ mua hàng.
+- Kiểm tra khả năng thao tác bằng cảm ứng.
+
+### 9.6. Mục tiêu
+
+Đảm bảo khách hàng có trải nghiệm thuận tiện,
+thống nhất và dễ sử dụng khi truy cập website
+PH Store từ bất kỳ thiết bị phổ biến nào.
+
+### 9.7. Tài liệu tham khảo
+
+- https://getbootstrap.com/docs/5.3/layout/breakpoints/
