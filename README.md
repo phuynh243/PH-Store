@@ -126,16 +126,16 @@ khách hàng và cửa hàng.
 
 ## 9. Kế hoạch thực hiện
 
+| Tuần | Nội dung thực hiện |
+| :---: | --- |
 | 1 | Khảo sát và phân tích nghiệp vụ |
 | 2 | Thiết kế UI/UX và cơ sở dữ liệu |
 | 3 | Xây dựng Django và trang quản trị |
-| 4 | Xây dựng giao diện và hiển thị sản phẩm |
-| 5 | Xây dựng các chức năng tương tác |
-| 6 | Hoàn thiện UI/UX và kiểm thử |
 | 4 | Xây dựng giao diện hiển thị sản phẩm |
 | 5 | Xây dựng tài khoản, yêu thích và giỏ hàng |
 | 6 | Tối ưu UI/UX, bảo mật và kiểm thử |
 | 7 | Triển khai và hoàn thiện báo cáo |
+
 
 ## 10. Tài liệu đồ án
 
