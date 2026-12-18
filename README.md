@@ -1,3 +1,4 @@
+
 # PH STORE - WEBSITE KINH DOANH ĐIỆN THOẠI IPHONE
 
 ## 1. Thông tin sinh viên
@@ -19,9 +20,9 @@ hướng đến tối ưu trải nghiệm người dùng.
 PH Store là website giới thiệu và hỗ trợ kinh doanh
 điện thoại iPhone trực tuyến.
 
-Website giúp khách hàng dễ dàng tìm kiếm, xem thông tin,
-lưu sản phẩm yêu thích, sử dụng giỏ hàng và liên hệ
-trực tiếp với cửa hàng để mua sản phẩm.
+Website giúp khách hàng dễ dàng tìm kiếm, xem thông tin
+sản phẩm, sử dụng giỏ hàng và liên hệ trực tiếp với
+cửa hàng để mua sản phẩm.
 
 Hệ thống tập trung vào giao diện hiện đại, trải nghiệm
 người dùng và khả năng ứng dụng trong thực tế.
@@ -32,9 +33,9 @@ người dùng và khả năng ứng dụng trong thực tế.
 - Tối ưu trải nghiệm người dùng (UI/UX).
 - Hiển thị thông tin sản phẩm rõ ràng.
 - Hỗ trợ tìm kiếm và lựa chọn sản phẩm.
-- Hỗ trợ lưu sản phẩm yêu thích và giỏ hàng.
 - Đơn giản hóa quá trình liên hệ mua hàng.
 - Hỗ trợ quản trị sản phẩm thuận tiện.
+- Tương thích với nhiều thiết bị.
 - Đảm bảo bảo mật cơ bản.
 
 ## 5. Chức năng chính
@@ -51,15 +52,18 @@ người dùng và khả năng ứng dụng trong thực tế.
 
 ### 5.2. Khách hàng
 
-- Sử dụng các chức năng của khách vãng lai.
+- Sử dụng các chức năng xem và tìm kiếm sản phẩm.
 - Đăng xuất tài khoản.
-- Thêm và xóa sản phẩm yêu thích.
 - Thêm sản phẩm vào giỏ hàng.
-- Cập nhật số lượng sản phẩm trong giỏ hàng.
-- Xóa sản phẩm khỏi giỏ hàng.
-- Xem tổng giá trị giỏ hàng.
+- Xem danh sách sản phẩm trong giỏ hàng.
+- Chọn hoặc bỏ chọn sản phẩm.
+- Xóa một hoặc nhiều sản phẩm khỏi giỏ hàng.
+- Xem tổng giá trị các sản phẩm được chọn.
 - Liên hệ mua hàng qua điện thoại, SMS,
   Zalo hoặc Facebook.
+
+Mỗi mã sản phẩm tương ứng với một chiếc iPhone
+riêng biệt và chỉ được thêm một lần vào giỏ hàng.
 
 ### 5.3. Quản trị viên
 
@@ -68,7 +72,7 @@ người dùng và khả năng ứng dụng trong thực tế.
 - Quản lý danh mục sản phẩm.
 - Quản lý hình ảnh sản phẩm.
 - Cập nhật giá bán.
-- Cập nhật tình trạng còn hàng.
+- Cập nhật tình trạng còn hàng hoặc hết hàng.
 - Quản lý tài khoản khách hàng.
 
 ## 6. Công nghệ sử dụng
@@ -78,76 +82,114 @@ người dùng và khả năng ứng dụng trong thực tế.
 | Python | Ngôn ngữ lập trình |
 | Django | Xây dựng hệ thống website |
 | Django Admin | Quản trị hệ thống |
+| Django Authentication | Xác thực và phân quyền |
 | HTML | Xây dựng cấu trúc giao diện |
 | CSS | Thiết kế giao diện |
 | JavaScript | Xử lý tương tác giao diện |
 | Bootstrap | Hỗ trợ thiết kế Responsive |
 | PostgreSQL | Lưu trữ dữ liệu |
-| GitHub | Quản lý mã nguồn và tiến độ |
+| Git và GitHub | Quản lý mã nguồn và tiến độ |
 
 ## 7. Định hướng UI/UX
 
 - Thiết kế hiện đại và tối giản.
+- Sử dụng màu sắc chủ đạo đỏ, đen và trắng.
 - Hình ảnh sản phẩm rõ nét.
 - Màu sắc và bố cục thống nhất.
 - Thông tin sản phẩm dễ đọc.
 - Điều hướng đơn giản và thuận tiện.
 - Tối ưu số lượng thao tác của khách hàng.
-- Tương thích với máy tính và điện thoại.
+- Tương thích với PC, Laptop, Tablet và Mobile.
 - Tối ưu tốc độ tải trang.
 - Hiển thị phản hồi khi người dùng thao tác.
+- Xử lý các trạng thái dữ liệu trống và lỗi.
 
 ## 8. Phạm vi đồ án
 
-### Trong phạm vi
+### 8.1. Trong phạm vi
 
 - Website giới thiệu sản phẩm.
 - Tìm kiếm và lọc sản phẩm.
 - Quản lý tài khoản.
-- Danh sách sản phẩm yêu thích.
-- Giỏ hàng.
+- Quản lý giỏ hàng.
 - Liên hệ mua hàng.
 - Quản trị sản phẩm.
+- Quản trị tài khoản khách hàng.
+- Thiết kế giao diện đa thiết bị.
 - Bảo mật cơ bản.
 
-### Ngoài phạm vi
+### 8.2. Ngoài phạm vi
 
+- Sản phẩm yêu thích.
 - Bình luận và đánh giá sản phẩm.
 - Thanh toán trực tuyến.
 - Quản lý đơn hàng.
 - Quản lý vận chuyển.
 - Thống kê doanh thu.
 - Tính toán trả góp.
+- Quản lý nghiệp vụ thu cũ đổi mới.
 - Trí tuệ nhân tạo.
 - Các nghiệp vụ quản lý kinh doanh phức tạp.
 
 Giao dịch mua bán được thực hiện trực tiếp giữa
 khách hàng và cửa hàng.
 
+Giỏ hàng chỉ hỗ trợ tập hợp các sản phẩm khách hàng
+quan tâm, không thực hiện đặt hàng hoặc giữ chỗ.
+
 ## 9. Kế hoạch thực hiện
 
 | Tuần | Nội dung thực hiện |
-| :---: | --- |
+|:---:|---|
 | 1 | Khảo sát và phân tích nghiệp vụ |
 | 2 | Thiết kế UI/UX và cơ sở dữ liệu |
 | 3 | Xây dựng Django và trang quản trị |
 | 4 | Xây dựng giao diện hiển thị sản phẩm |
-| 5 | Xây dựng tài khoản, yêu thích và giỏ hàng |
+| 5 | Xây dựng tài khoản và giỏ hàng |
 | 6 | Tối ưu UI/UX, bảo mật và kiểm thử |
 | 7 | Triển khai và hoàn thiện báo cáo |
-
 
 ## 10. Tài liệu đồ án
 
 - [Phân tích nghiệp vụ](docs/business-analysis.md)
 - [Yêu cầu hệ thống](docs/requirements.md)
+- [Sơ đồ cấu trúc website](docs/sitemap.md)
 - [Tìm hiểu Markdown](docs/markdown-notes.md)
 
-## 11. Báo cáo tiến độ
+## 11. Thiết kế giao diện
+
+Các bản thiết kế giao diện được lưu trong thư mục
+`design/`.
+
+### 11.1. Trang chủ
+
+- [Desktop](design/homepage/desktop.webp)
+- [Tablet](design/homepage/tablet.webp)
+- [Mobile](design/homepage/mobile.webp)
+
+### 11.2. Danh sách sản phẩm
+
+- [Desktop](design/product-listing/desktop.webp)
+- [Tablet](design/product-listing/tablet.webp)
+- [Mobile](design/product-listing/mobile.webp)
+
+### 11.3. Các giao diện khác
+
+- Trang chi tiết sản phẩm.
+- Trang giỏ hàng.
+- Trạng thái giỏ hàng trống.
+- Trang đăng nhập.
+- Trang đăng ký.
+- Trang liên hệ.
+
+Các bản thiết kế tiếp tục được cập nhật trong
+quá trình thực hiện đồ án.
+
+## 12. Báo cáo tiến độ
 
 - [Ngày 01 - 27/11/2026](daily-reports/day-01.md)
 
-## 12. Lịch sử điều chỉnh
+## 13. Lịch sử điều chỉnh
 
 ### Ngày 01/12/2026
 
@@ -156,10 +198,19 @@ khách hàng và cửa hàng.
 - Đơn giản hóa công nghệ sử dụng.
 - Thu gọn các nghiệp vụ không cần thiết.
 - Loại bỏ chức năng bình luận và đánh giá.
-- Bổ sung danh sách sản phẩm yêu thích.
 - Tập trung vào giao diện và trải nghiệm người dùng.
 - Ưu tiên khả năng ứng dụng thực tế.
 
-## 13. Trạng thái dự án
+### Ngày 18/12/2026
+
+- Loại bỏ chức năng sản phẩm yêu thích.
+- Đơn giản hóa chức năng giỏ hàng.
+- Quản lý mỗi chiếc iPhone bằng một mã riêng.
+- Loại bỏ chức năng tăng giảm số lượng.
+- Bổ sung chọn và bỏ chọn sản phẩm trong giỏ hàng.
+- Bổ sung trạng thái giỏ hàng trống.
+- Đồng bộ tài liệu nghiệp vụ và thiết kế UI/UX.
+
+## 14. Trạng thái dự án
 
 Đang trong giai đoạn phân tích và thiết kế hệ thống.

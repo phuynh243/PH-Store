@@ -29,15 +29,7 @@ giao diện hiện đại và trải nghiệm người dùng.
 | FR08 | Lọc sản phẩm theo dòng máy và giá bán |
 | FR09 | Hiển thị tình trạng còn hàng |
 
-### 2.3. Sản phẩm yêu thích
-
-| Mã | Yêu cầu |
-|---|---|
-| FR10 | Thêm sản phẩm vào danh sách yêu thích |
-| FR11 | Xem danh sách sản phẩm yêu thích |
-| FR12 | Xóa sản phẩm khỏi danh sách yêu thích |
-
-### 2.4. Giỏ hàng
+### 2.3. Giỏ hàng
 
 | Mã | Yêu cầu |
 |---|---|
@@ -47,7 +39,7 @@ giao diện hiện đại và trải nghiệm người dùng.
 | FR16 | Xóa sản phẩm khỏi giỏ hàng |
 | FR17 | Tính tổng giá trị giỏ hàng |
 
-### 2.5. Liên hệ mua hàng
+### 2.4. Liên hệ mua hàng
 
 | Mã | Yêu cầu |
 |---|---|
@@ -57,7 +49,7 @@ giao diện hiện đại và trải nghiệm người dùng.
 | FR21 | Hỗ trợ liên hệ qua Zalo |
 | FR22 | Hỗ trợ liên hệ qua Facebook |
 
-### 2.6. Quản trị hệ thống
+### 2.5. Quản trị hệ thống
 
 | Mã | Yêu cầu |
 |---|---|
@@ -112,7 +104,6 @@ giao diện hiện đại và trải nghiệm người dùng.
 | Quản lý tài khoản | Cao |
 | Liên hệ mua hàng | Cao |
 | Bảo mật cơ bản | Cao |
-| Sản phẩm yêu thích | Trung bình |
 | Giỏ hàng | Trung bình |
 
 ## 5. Giới hạn hệ thống
@@ -132,7 +123,6 @@ trao đổi và xác nhận giao dịch mua bán.
 - Website hiển thị đầy đủ thông tin sản phẩm.
 - Khách hàng có thể tìm kiếm và lọc sản phẩm.
 - Chức năng đăng ký và đăng nhập hoạt động đúng.
-- Danh sách yêu thích được lưu theo tài khoản.
 - Giỏ hàng hiển thị đúng sản phẩm và tổng giá trị.
 - Các phương thức liên hệ hoạt động phù hợp.
 - Quản trị viên có thể cập nhật sản phẩm.

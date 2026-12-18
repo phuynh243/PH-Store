@@ -28,9 +28,8 @@ flowchart TD
     B --> B3[Chi tiết sản phẩm]
     B --> B4[Đăng nhập]
     B --> B5[Đăng ký]
-    B --> B6[Sản phẩm yêu thích]
-    B --> B7[Giỏ hàng]
-    B --> B8[Liên hệ cửa hàng]
+    B --> B6[Giỏ hàng]
+    B --> B7[Liên hệ cửa hàng]
 
     C --> C1[Đăng nhập Admin]
     C --> C2[Quản lý sản phẩm]
@@ -49,9 +48,8 @@ flowchart TD
 | P03 | Chi tiết sản phẩm | /products/slug/ |
 | P04 | Đăng nhập | /login/ |
 | P05 | Đăng ký | /register/ |
-| P06 | Sản phẩm yêu thích | /favorites/ |
-| P07 | Giỏ hàng | /cart/ |
-| P08 | Liên hệ cửa hàng | /contact/ |
+| P06 | Giỏ hàng | /cart/ |
+| P07 | Liên hệ cửa hàng | /contact/ |
 
 ### 4.2. Trang quản trị
 
@@ -92,7 +90,6 @@ khi cấu hình Django Admin.
 - Hiển thị thông tin bảo hành.
 - Hiển thị mô tả sản phẩm.
 - Thêm sản phẩm vào giỏ hàng.
-- Thêm sản phẩm vào danh sách yêu thích.
 - Liên hệ mua hàng.
 
 ### 5.4. Trang đăng nhập
@@ -108,13 +105,7 @@ khi cấu hình Django Admin.
 - Kiểm tra tính hợp lệ của dữ liệu.
 - Tạo tài khoản khách hàng.
 
-### 5.6. Trang sản phẩm yêu thích
-
-- Hiển thị danh sách sản phẩm đã lưu.
-- Xóa sản phẩm khỏi danh sách.
-- Điều hướng đến trang chi tiết sản phẩm.
-
-### 5.7. Trang giỏ hàng
+### 5.6. Trang giỏ hàng
 
 - Hiển thị sản phẩm trong giỏ hàng.
 - Hiển thị giá bán và số lượng.
@@ -123,14 +114,14 @@ khi cấu hình Django Admin.
 - Hiển thị tổng giá trị giỏ hàng.
 - Liên hệ cửa hàng để mua hàng.
 
-### 5.8. Trang liên hệ
+### 5.7. Trang liên hệ
 
 - Hiển thị địa chỉ cửa hàng.
 - Hiển thị số điện thoại.
 - Hỗ trợ gọi điện và SMS.
 - Hỗ trợ liên hệ qua Zalo và Facebook.
 
-### 5.9. Trang quản trị
+### 5.8. Trang quản trị
 
 - Đăng nhập quản trị viên.
 - Thêm, sửa, xóa và ẩn sản phẩm.
@@ -148,7 +139,6 @@ khi cấu hình Django Admin.
 | Chi tiết sản phẩm | Có | Có | Có |
 | Đăng nhập | Có | Không cần | Không cần |
 | Đăng ký | Có | Không cần | Không cần |
-| Sản phẩm yêu thích | Không | Có | Không yêu cầu |
 | Giỏ hàng | Không | Có | Không yêu cầu |
 | Liên hệ | Có | Có | Có |
 | Trang quản trị | Không | Không | Có |
@@ -163,7 +153,6 @@ khi cấu hình Django Admin.
 - Liên hệ.
 - Thanh tìm kiếm.
 - Biểu tượng tài khoản.
-- Biểu tượng yêu thích.
 - Biểu tượng giỏ hàng.
 
 ### Footer
@@ -180,7 +169,6 @@ khi cấu hình Django Admin.
 - Hạn chế số lượng trang không cần thiết.
 - Điều hướng đơn giản và dễ hiểu.
 - Không bắt buộc đăng nhập để xem sản phẩm.
-- Yêu cầu đăng nhập khi lưu sản phẩm yêu thích
   hoặc sử dụng giỏ hàng.
 - Tách biệt giao diện khách hàng và quản trị viên.
 - Tối ưu trải nghiệm trên thiết bị di động.
@@ -229,7 +217,6 @@ Website PH Store được thiết kế theo hướng Responsive,
 - Kiểm thử trên nhiều kích thước màn hình.
 - Kiểm thử trên Chrome, Edge, Safari và Firefox.
 - Kiểm thử thao tác tìm kiếm sản phẩm.
-- Kiểm thử đăng nhập, yêu thích và giỏ hàng.
 - Kiểm thử các phương thức liên hệ mua hàng.
 - Kiểm tra khả năng thao tác bằng cảm ứng.
 

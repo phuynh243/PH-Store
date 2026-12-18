@@ -5,8 +5,7 @@
 PH Store là website giới thiệu và hỗ trợ kinh doanh
 điện thoại iPhone trực tuyến.
 
-Hệ thống giúp khách hàng tìm kiếm, lựa chọn, lưu
-sản phẩm yêu thích, sử dụng giỏ hàng và liên hệ
+Hệ thống giúp khách hàng tìm kiếm, lựa chọn, sử dụng giỏ hàng và liên hệ
 trực tiếp với cửa hàng để mua sản phẩm.
 
 ## 2. Phân tích hiện trạng
@@ -33,7 +32,6 @@ Xây dựng website PH Store nhằm:
 - Tập trung thông tin sản phẩm tại một website.
 - Hỗ trợ tìm kiếm và lọc sản phẩm.
 - Cung cấp hình ảnh và thông tin sản phẩm rõ ràng.
-- Cho phép khách hàng lưu sản phẩm yêu thích.
 - Hỗ trợ khách hàng sử dụng giỏ hàng.
 - Đơn giản hóa quá trình liên hệ mua hàng.
 - Hỗ trợ chủ cửa hàng quản lý sản phẩm.
@@ -71,15 +69,7 @@ Xây dựng website PH Store nhằm:
 3. Nếu hợp lệ, hệ thống cho phép đăng nhập.
 4. Nếu không hợp lệ, hệ thống thông báo lỗi.
 
-### 5.4. Nghiệp vụ sản phẩm yêu thích
-
-1. Khách hàng đăng nhập.
-2. Khách hàng lựa chọn sản phẩm.
-3. Nhấn biểu tượng yêu thích.
-4. Hệ thống lưu sản phẩm vào danh sách yêu thích.
-5. Khách hàng có thể xem hoặc xóa sản phẩm đã lưu.
-
-### 5.5. Nghiệp vụ giỏ hàng
+### 5.4. Nghiệp vụ giỏ hàng
 
 1. Khách hàng đăng nhập.
 2. Khách hàng lựa chọn sản phẩm.
@@ -88,7 +78,7 @@ Xây dựng website PH Store nhằm:
 5. Khách hàng có thể thay đổi số lượng hoặc xóa sản phẩm.
 6. Hệ thống tính tổng giá trị giỏ hàng.
 
-### 5.6. Nghiệp vụ liên hệ mua hàng
+### 5.5. Nghiệp vụ liên hệ mua hàng
 
 1. Người dùng lựa chọn sản phẩm muốn mua.
 2. Nhấn nút Mua ngay hoặc Liên hệ mua hàng.
@@ -105,7 +95,7 @@ Xây dựng website PH Store nhằm:
 Website không thực hiện thanh toán trực tuyến
 và không quản lý đơn hàng.
 
-### 5.7. Nghiệp vụ quản lý sản phẩm
+### 5.6. Nghiệp vụ quản lý sản phẩm
 
 1. Quản trị viên đăng nhập trang quản trị.
 2. Truy cập chức năng quản lý sản phẩm.
@@ -114,7 +104,7 @@ và không quản lý đơn hàng.
 5. Hệ thống kiểm tra và lưu thông tin.
 6. Website hiển thị thông tin sản phẩm đã cập nhật.
 
-### 5.8. Nghiệp vụ quản lý tài khoản
+### 5.7. Nghiệp vụ quản lý tài khoản
 
 1. Quản trị viên đăng nhập trang quản trị.
 2. Xem danh sách tài khoản khách hàng.
@@ -127,8 +117,6 @@ và không quản lý đơn hàng.
 |---|---|
 | BR01 | Tên đăng nhập không được trùng lặp |
 | BR02 | Khách hàng phải đăng nhập để sử dụng giỏ hàng |
-| BR03 | Khách hàng phải đăng nhập để lưu sản phẩm yêu thích |
-| BR04 | Một sản phẩm không được lưu trùng trong danh sách yêu thích |
 | BR05 | Giá bán sản phẩm phải lớn hơn 0 |
 | BR06 | Số lượng sản phẩm trong giỏ hàng phải lớn hơn 0 |
 | BR07 | Sản phẩm hết hàng không được thêm vào giỏ hàng |
@@ -143,7 +131,6 @@ và không quản lý đơn hàng.
 - Quản lý tài khoản.
 - Hiển thị sản phẩm.
 - Tìm kiếm và lọc sản phẩm.
-- Quản lý sản phẩm yêu thích.
 - Quản lý giỏ hàng.
 - Liên hệ mua hàng.
 - Quản trị sản phẩm.
