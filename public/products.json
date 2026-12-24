@@ -1,0 +1,90 @@
+[
+  {
+    "id": "ph-iphone-13-128gb",
+    "name": "iPhone 13 128GB",
+    "name_lower": "iphone 13 128gb",
+    "price": 6999000,
+    "description": "Dữ liệu mẫu dùng để kiểm thử website. Hình ảnh, ngoại hình và tình trạng hàng thực tế cần được xác nhận trước khi công bố.",
+    "category": "iPhone cũ",
+    "subcategory": "iPhone 13 Series",
+    "brand": "Apple",
+    "storage": "128GB",
+    "color": "Hồng",
+    "battery": 100,
+    "condition": "Đẹp",
+    "in_stock": true,
+    "imageUrls": [
+      "/public/img/pasted-image-1798108683411.png"
+    ],
+    "videoUrl": "",
+    "videoLink": "",
+    "createdAt": "2026-12-24T15:31:55.296Z",
+    "updatedAt": "2026-12-24T15:31:55.296Z"
+  },
+  {
+    "id": "ph-iphone-xr-64gb",
+    "name": "iPhone XR 64GB",
+    "name_lower": "iphone xr 64gb",
+    "price": 2999000,
+    "description": "Dữ liệu mẫu dùng để kiểm thử website. Hình ảnh, ngoại hình và tình trạng hàng thực tế cần được xác nhận trước khi công bố.",
+    "category": "iPhone cũ",
+    "subcategory": "iPhone X Series",
+    "brand": "Apple",
+    "storage": "64GB",
+    "color": "Trắng",
+    "battery": 100,
+    "condition": "Chưa xác nhận",
+    "in_stock": true,
+    "imageUrls": [
+      "/public/img/ph-demo-placeholder.svg"
+    ],
+    "videoUrl": "",
+    "videoLink": "",
+    "createdAt": "2026-12-24T15:31:55.296Z",
+    "updatedAt": "2026-12-24T15:31:55.296Z"
+  },
+  {
+    "id": "ph-iphone-12-64gb",
+    "name": "iPhone 12 64GB",
+    "name_lower": "iphone 12 64gb",
+    "price": 5650000,
+    "description": "Dữ liệu mẫu dùng để kiểm thử website. Hình ảnh, ngoại hình và tình trạng hàng thực tế cần được xác nhận trước khi công bố.",
+    "category": "iPhone cũ",
+    "subcategory": "iPhone 12 Series",
+    "brand": "Apple",
+    "storage": "64GB",
+    "color": "Trắng",
+    "battery": 100,
+    "condition": "Chưa xác nhận",
+    "in_stock": true,
+    "imageUrls": [
+      "/public/img/ph-demo-placeholder.svg"
+    ],
+    "videoUrl": "",
+    "videoLink": "",
+    "createdAt": "2026-12-24T15:31:55.295Z",
+    "updatedAt": "2026-12-24T15:31:55.295Z"
+  },
+  {
+    "id": "ph-iphone-11-256gb",
+    "name": "iPhone 11 256GB",
+    "name_lower": "iphone 11 256gb",
+    "price": 4550000,
+    "description": "Dữ liệu mẫu dùng để kiểm thử website. Hình ảnh, ngoại hình và tình trạng hàng thực tế cần được xác nhận trước khi công bố.",
+    "category": "iPhone cũ",
+    "subcategory": "iPhone 11 Series",
+    "brand": "Apple",
+    "storage": "256GB",
+    "color": "Vàng",
+    "battery": 91,
+    "condition": "Chưa xác nhận",
+    "in_stock": true,
+    "imageUrls": [
+      "/public/img/ph-demo-placeholder.svg"
+    ],
+    "videoUrl": "",
+    "videoLink": "",
+    "createdAt": "2026-12-24T15:31:55.294Z",
+    "updatedAt": "2026-12-24T15:31:55.294Z"
+  }
+]

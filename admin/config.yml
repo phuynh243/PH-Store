@@ -1,0 +1,47 @@
+# Local preparation only. Configure your own GitHub repository and OAuth before login.
+backend:
+  name: github
+  repo: phuynh243/PH-Store
+  branch: main
+media_folder: public/img
+public_folder: /img
+logo_url: /img/ph-store-logo.png
+collections:
+  - name: categories
+    label: Danh mục
+    folder: content/categories
+    create: true
+    fields:
+      - {label: Tên danh mục, name: title, widget: string}
+  - name: brands
+    label: Thương hiệu
+    folder: content/brands
+    create: true
+    fields:
+      - {label: Tên thương hiệu, name: title, widget: string}
+  - name: subcategories
+    label: Dòng iPhone
+    folder: content/subcategories
+    create: true
+    fields:
+      - {label: Tên dòng máy, name: title, widget: string}
+  - name: products
+    label: Sản phẩm
+    folder: content/products
+    create: true
+    slug: '{{slug}}'
+    fields:
+      - {label: Tên sản phẩm, name: title, widget: string}
+      - {label: Giá bán VNĐ, name: price, widget: number, value_type: int, min: 0}
+      - {label: Ảnh đại diện, name: image, widget: image}
+      - {label: Album ảnh, name: images, widget: image, multiple: true, required: false}
+      - {label: Danh mục, name: category, widget: relation, collection: categories, search_fields: [title], value_field: title, display_fields: [title], default: 'iPhone cũ'}
+      - {label: Dòng iPhone, name: subcategory, widget: relation, collection: subcategories, search_fields: [title], value_field: title, display_fields: [title]}
+      - {label: Thương hiệu, name: brand, widget: relation, collection: brands, search_fields: [title], value_field: title, display_fields: [title], default: Apple}
+      - {label: Dung lượng, name: storage, widget: select, options: [64GB, 128GB, 256GB, 512GB, 1TB, 2TB]}
+      - {label: Màu sắc, name: color, widget: string}
+      - {label: Pin (%), name: battery, widget: number, value_type: int, min: 0, max: 100}
+      - {label: Ngoại hình, name: condition, widget: string}
+      - {label: Còn hàng, name: in_stock, widget: boolean, default: false}
+      - {label: Ẩn sản phẩm, name: hidden, widget: boolean, default: false}
+      - {label: Mô tả, name: body, widget: markdown}

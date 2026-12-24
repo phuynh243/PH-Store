@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+node_modules
+
+# PH Store Node.js
+node_modules/
+.env*
+.vercel/
+dist/
+.cache/

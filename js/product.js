@@ -1,0 +1,252 @@
+// js/product-detail.js
+
+import { addItemToCart } from './cart.js?v=8';
+import { showNotification } from './notifications.js?v=8';
+import { createProductCard } from './public-products.js?v=8'; // Import the shared function
+import { showPageAfterLoad } from './loadPage.js?v=8';
+
+/**
+ * Fetches all products from the static JSON file.
+ * @returns {Promise<Array<Object>>} A promise that resolves to an array of products.
+ */
+async function fetchAllProducts() {
+    try {
+        const response = await fetch('/public/products.json');
+        if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        return await response.json();
+    } catch (error) {
+        console.error("Error fetching products:", error);
+        return [];
+    }
+}
+
+/**
+ * Fetches and displays related products based on category.
+ * @param {string} currentProductId - The ID of the product currently being viewed, to exclude it from the list.
+ * @param {string} category - The category to fetch related products from.
+ */
+async function fetchAndDisplayRelatedProducts(currentProductId, category) {
+    const container = document.getElementById('relatedProductsContainer');
+    if (!container) return;
+
+    container.innerHTML = `<p>Đang tải sản phẩm liên quan...</p>`;
+
+    try {
+        const allProducts = await fetchAllProducts();
+
+        // Filter products by category and exclude current product
+        let relatedProducts = allProducts
+            .filter(p => p.category === category && p.id !== currentProductId)
+            .slice(0, 4);
+
+        container.innerHTML = ''; // Clear loading message
+
+        if (relatedProducts.length > 0) {
+            relatedProducts.forEach(product => {
+                const productCard = createProductCard(product);
+                container.appendChild(productCard);
+            });
+        } else {
+            container.innerHTML = `<p>Chưa có sản phẩm liên quan.</p>`;
+        }
+    } catch (error) {
+        console.error("Error fetching related products:", error);
+        container.innerHTML = `<p>Không thể tải sản phẩm liên quan.</p>`;
+    }
+}
+
+
+function styleDescription(description) {
+    if (!description) {
+        return 'No description available.';
+    }
+    // Trim the description to remove leading/trailing whitespace
+    const trimmedDescription = description.trim();
+    const lines = trimmedDescription.split('\n').filter(line => line.trim().length > 0);
+
+    if (lines.length === 0) {
+        return 'No description available.';
+    }
+
+    // Check if the content is intended to be a list
+    const isList = lines.every(line => line.trim().startsWith('-'));
+
+    if (isList) {
+        // Process as a list
+        const listItems = lines.map(line => {
+            // Remove the "- " prefix and wrap in <li>
+            const itemContent = line.trim().substring(1).trim();
+            return `<li>${itemContent}</li>`;
+        }).join('');
+        return `<ul>${listItems}</ul>`;
+    } else {
+        // If not a list, treat as paragraphs, replacing newlines with <br>
+        return trimmedDescription.replace(/\n/g, '<br>');
+    }
+}
+
+document.addEventListener('DOMContentLoaded', async () => {
+    const urlParams = new URLSearchParams(window.location.search);
+    const productId = urlParams.get('id');
+
+    const productDetailContainer = document.getElementById('productDetailContainer');
+    const errorMessage = document.getElementById('errorMessage');
+
+    const productMainImage = document.getElementById('productMainImage');
+    const thumbnailGallery = document.getElementById('thumbnailGallery');
+    const productName = document.querySelectorAll('.productDetailName'); //
+    const pageListingName = document.querySelector('.product-detail-section .page-listing li.active a'); //
+    const productPrice = document.getElementById('productPrice');
+    const productCategory = document.getElementById('productCategory');
+    const productDescription = document.getElementById('productDescription');
+    const addToCartBtn = document.getElementById('addToCartBtn');
+
+    let currentProduct = null;
+
+    if (!productId) {
+        if (errorMessage) {
+            errorMessage.textContent = "Thiếu mã sản phẩm.";
+            errorMessage.style.display = 'block';
+        }
+        showNotification("Thiếu mã sản phẩm.", 'error');
+        showPageAfterLoad();
+        return;
+    }
+    if (errorMessage) errorMessage.style.display = 'none';
+    if (productDetailContainer) productDetailContainer.style.display = 'none';
+
+    try {
+        // Fetch all products and find the one matching the ID
+        const allProducts = await fetchAllProducts();
+        currentProduct = allProducts.find(p => p.id === productId);
+
+        if (currentProduct) {
+            // TODO: Select different container
+            const breadcrumbContainer = document.getElementById('breadcrumb-container');
+            if (breadcrumbContainer) {
+                const category = currentProduct.category || '';
+                const subcategory = currentProduct.subcategory || '';
+                const productNameText = currentProduct.name || 'Product';
+
+                const breadcrumbParts = [];
+
+                if (category) {
+                    breadcrumbParts.push(`<a href="products.html?category=${encodeURIComponent(category)}">${category}</a>`);
+                }
+                if (subcategory) {
+                    // Assuming the link for a subcategory also needs the parent category
+                    breadcrumbParts.push(`<a href="products.html?category=${encodeURIComponent(category)}&type=${encodeURIComponent(subcategory)}">${subcategory}</a>`);
+                }
+                breadcrumbParts.push(`<span>${productNameText}</span>`);
+
+                breadcrumbContainer.innerHTML = breadcrumbParts.join(' / ');
+            }
+            
+            productName.forEach(n => {
+                n.textContent = currentProduct.name || 'N/A';
+
+                const defaultProductNameFontSizeTxt = window.getComputedStyle(n).fontSize;
+                const defaultProductNameFontSize = Number(defaultProductNameFontSizeTxt.substring(0,(defaultProductNameFontSizeTxt.length - 2)));
+
+                // Dynamic font sizing for product name
+                const nameLength = currentProduct.name ? currentProduct.name.length : 0;
+                if (nameLength >= 15 && nameLength <= 25) {
+                    n.style.fontSize = `${defaultProductNameFontSize - 4}px`;
+                } else if (nameLength > 25) {
+                    n.style.fontSize = `${defaultProductNameFontSize - 8}px`;
+                }
+            })
+            //productName.textContent = currentProduct.name || 'N/A';
+            pageListingName.textContent = currentProduct.name || 'N/A';
+
+            productPrice.textContent = `${Number(currentProduct.price).toLocaleString('vi-VN')} ₫`;
+            // The old productCategory text is now replaced by the breadcrumb
+            productCategory.textContent = currentProduct.category || 'iPhone cũ';
+            productDescription.textContent = currentProduct.description || 'Chưa có mô tả.';
+            const specs = document.getElementById('phSpecs');
+            for (const [label, value] of [['Dung lượng', currentProduct.storage], ['Màu sắc', currentProduct.color], ['Pin', currentProduct.battery == null ? '' : `${currentProduct.battery}%`], ['Ngoại hình', currentProduct.condition], ['Dòng iPhone', currentProduct.subcategory]]) {
+                const dt = document.createElement('dt'); dt.textContent = label;
+                const dd = document.createElement('dd'); dd.textContent = value || 'Chưa cập nhật';
+                specs.append(dt, dd);
+            }
+            const stock = document.getElementById('phStock');
+            stock.textContent = currentProduct.in_stock === true ? 'Còn hàng' : currentProduct.in_stock === false ? 'Đã bán' : 'Liên hệ kiểm tra tồn kho';
+            stock.dataset.available = String(currentProduct.in_stock === true);
+            addToCartBtn.disabled = currentProduct.in_stock === false;
+            if (addToCartBtn.disabled) addToCartBtn.textContent = 'Đã bán';
+
+            productMainImage.src = 'img/placeholder-image.png';
+            thumbnailGallery.innerHTML = '';
+
+            if (currentProduct.imageUrls && Array.isArray(currentProduct.imageUrls) && currentProduct.imageUrls.length > 0) {
+                productMainImage.src = currentProduct.imageUrls[0];
+
+                currentProduct.imageUrls.forEach((imageUrl, index) => {
+                    const thumbDiv = document.createElement('div');
+                    const thumb = document.createElement('img');
+                    thumb.src = imageUrl;
+                    thumb.alt = `${currentProduct.name} thumbnail ${index + 1}`;
+                    thumbDiv.classList.add('thumbnail');
+                    if (index === 0) {
+                        thumbDiv.classList.add('active');
+                    }
+                    thumbDiv.addEventListener('click', () => {
+                        productMainImage.src = imageUrl;
+                        document.querySelectorAll('.thumbnail-gallery .thumbnail').forEach(t => t.classList.remove('active'));
+                        thumbDiv.classList.add('active');
+                    });
+                    thumbDiv.appendChild(thumb);
+                    thumbnailGallery.appendChild(thumbDiv);
+                });
+            } else {
+                productMainImage.src = 'img/placeholder-image.png';
+            }
+
+            productMainImage.alt = currentProduct.name || 'Product Image';
+            addToCartBtn.setAttribute('data-product-id', productId);
+
+            document.title = `PH Store - ${currentProduct.name}`;
+            const metaDescriptionContent = `Khám phá ${currentProduct.name} tại PH Store. ${String(currentProduct.description || '').slice(0, 100)}`;
+
+            let metaTag = document.querySelector('meta[name="description"]');
+            if (!metaTag) {
+                metaTag = document.createElement('meta');
+                metaTag.name = "description";
+                document.head.appendChild(metaTag);
+            }
+            metaTag.setAttribute('content', metaDescriptionContent);
+
+            addToCartBtn.addEventListener('click', () => {
+                if (currentProduct && currentProduct.in_stock !== false) {
+                    addItemToCart(currentProduct);
+                    showNotification(`Đã thêm ${currentProduct.name} vào giỏ hàng!`, 'success');
+                }
+            });
+
+            // Fetch and display related products
+            if (currentProduct.category) {
+                await fetchAndDisplayRelatedProducts(productId, currentProduct.category);
+
+            }
+            if (productDetailContainer) productDetailContainer.style.display = 'flex';
+        } else {
+            if (errorMessage) {
+                errorMessage.textContent = "Không tìm thấy sản phẩm.";
+                errorMessage.style.display = 'block';
+            }
+            showNotification("Không tìm thấy sản phẩm.", 'error');
+        }
+    } catch (error) {
+        console.error("Error fetching product details:", error);
+
+        if (errorMessage) {
+            errorMessage.textContent = `Không thể tải chi tiết sản phẩm: ${error.message}. Vui lòng thử lại.`;
+            errorMessage.style.display = 'block';
+        }
+        showNotification(`Không thể tải chi tiết sản phẩm: ${error.message}`, 'error');
+    } finally {
+        showPageAfterLoad();
+    }
+});
