@@ -14,7 +14,7 @@
     "condition": "Đẹp",
     "in_stock": true,
     "imageUrls": [
-      "/public/img/pasted-image-1798108683411.png"
+      "./public/img/pasted-image-1798108683411.png"
     ],
     "videoUrl": "",
     "videoLink": "",
@@ -36,7 +36,7 @@
     "condition": "Chưa xác nhận",
     "in_stock": true,
     "imageUrls": [
-      "/public/img/ph-demo-placeholder.svg"
+      "./public/img/ph-demo-placeholder.svg"
     ],
     "videoUrl": "",
     "videoLink": "",
@@ -58,7 +58,7 @@
     "condition": "Chưa xác nhận",
     "in_stock": true,
     "imageUrls": [
-      "/public/img/ph-demo-placeholder.svg"
+      "./public/img/ph-demo-placeholder.svg"
     ],
     "videoUrl": "",
     "videoLink": "",
@@ -80,7 +80,7 @@
     "condition": "Chưa xác nhận",
     "in_stock": true,
     "imageUrls": [
-      "/public/img/ph-demo-placeholder.svg"
+      "./public/img/ph-demo-placeholder.svg"
     ],
     "videoUrl": "",
     "videoLink": "",

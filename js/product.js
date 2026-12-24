@@ -11,7 +11,7 @@ import { showPageAfterLoad } from './loadPage.js?v=8';
  */
 async function fetchAllProducts() {
     try {
-        const response = await fetch('/public/products.json');
+        const response = await fetch('./public/products.json');
         if (!response.ok) {
             throw new Error(`HTTP error! status: ${response.status}`);
         }

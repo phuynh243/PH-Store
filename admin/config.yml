@@ -5,7 +5,7 @@ backend:
   branch: main
 media_folder: public/img
 public_folder: /img
-logo_url: /img/ph-store-logo.png
+logo_url: https://phuynh243.github.io/PH-Store/img/ph-store-logo.png
 collections:
   - name: categories
     label: Danh mục

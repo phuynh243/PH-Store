@@ -302,7 +302,7 @@ export function createProductCard(product) { // <-- "export" keyword added here
 
     const cardHtml = `
         <div class="product-card" data-product-id="${escapeHtml(productId)}">
-            <a href="/product.html?id=${encodeURIComponent(productId)}" class="product-link">
+            <a href="./product.html?id=${encodeURIComponent(productId)}" class="product-link">
                 <div class="product-image">
                     <img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(productName)}" loading="lazy" decoding="async">
                 </div>
@@ -359,7 +359,7 @@ export function createProductCard(product) { // <-- "export" keyword added here
         buyNowButton.addEventListener('click', (event) => {
             event.stopPropagation();
             event.preventDefault();
-            window.location.href = '/contact.html';
+            window.location.href = './contact.html';
         });
     }
 
@@ -438,7 +438,7 @@ export function productsByRow(container) {
 async function fetchProductsFromDB(productLimit = null, category = null) {
     try {
         // Fetch products from the static JSON file
-        const response = await fetch('/public/products.json');
+        const response = await fetch('./public/products.json');
         if (!response.ok) {
             throw new Error(`HTTP error! status: ${response.status}`);
         }
@@ -933,7 +933,7 @@ function setNavDropdownLinks() {
             const productLink = document.createElement('a');
 
             //TODO: FIX link
-            const hrefLink = `/products.html?${isCategoryType(category)}=${encodeURIComponent(item)}`;  // encode "&" in names like "Power & Charging"
+            const hrefLink = `./products.html?${isCategoryType(category)}=${encodeURIComponent(item)}`;  // encode "&" in names like "Power & Charging"
             productLink.setAttribute('href', hrefLink);
 
             productLink.textContent = item === 'all' ? 'Tất cả' : item;

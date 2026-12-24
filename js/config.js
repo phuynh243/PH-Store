@@ -14,7 +14,7 @@ export const STORE_CONFIG = Object.freeze({
 
     openingHours: '24/7',
 
-    contactUrl: '/contact.html',
+    contactUrl: './contact.html',
 
     facebookUrl: '',
 

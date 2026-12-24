@@ -8,7 +8,7 @@ function imageUrl(value) {
   if (!value || typeof value !== 'string') return '';
   if (/^https?:\/\//i.test(value)) return value;
   const clean = value.replace(/^\/+/, '');
-  return '/' + (clean.startsWith('public/') ? clean : 'public/' + clean);
+  return './' + (clean.startsWith('public/') ? clean : 'public/' + clean);
 }
 try {
   const products = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(file => {

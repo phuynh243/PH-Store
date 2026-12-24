@@ -13,7 +13,7 @@ import { showNotification } from './notifications.js?v=8'; // Import notificatio
 const formatPrice = value => new Intl.NumberFormat('vi-VN', {style:'currency', currency:'VND'}).format(Number(value));
 const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const specs = item => [item.storage, item.color, item.battery != null && item.battery !== '' ? `Pin ${String(item.battery).replace(/%$/, '')}%` : '', item.condition].filter(Boolean).join(' · ') || item.category || '';
-const safeImage = value => { try { const url = new URL(value, location.href); return ['http:', 'https:'].includes(url.protocol) ? url.href : '/public/img/ph-demo-placeholder.svg'; } catch { return '/public/img/ph-demo-placeholder.svg'; } };
+const safeImage = value => { try { const url = new URL(value, location.href); return ['http:', 'https:'].includes(url.protocol) ? url.href : './public/img/ph-demo-placeholder.svg'; } catch { return './public/img/ph-demo-placeholder.svg'; } };
 
 // Get DOM elements for the cart page
 const cartItemsContainer = document.getElementById('cartItemsContainer');
@@ -183,6 +183,6 @@ if (proceedToCheckoutBtn) {
             showNotification('Giỏ hàng đang trống.', 'error');
             return;
         }
-        window.location.href = '/contact.html';
+        window.location.href = './contact.html';
     });
 }
